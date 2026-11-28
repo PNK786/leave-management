@@ -1,7 +1,6 @@
 package com.project.employeService.config;
 
 import com.project.employeService.service.EmployeeUserDetailsService;
-import org.springframework.beans.factory.annotation.Value;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
 import org.springframework.http.HttpMethod;
@@ -19,8 +18,6 @@ import org.springframework.security.web.SecurityFilterChain;
 @EnableMethodSecurity
 public class SecurityConfig {
 
-//    @Value("${jwt.secret}")
-//    private String secret;
 
     @Bean
     public PasswordEncoder passwordEncoder() {
